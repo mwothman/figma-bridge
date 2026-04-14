@@ -1,0 +1,44 @@
+name: figma_bridge
+description: "Figma to Flutter code bridge tool"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP & API
+  http: ^1.2.2
+
+  # State management
+  provider: ^6.1.2
+
+  # Local storage (settings persistence)
+  shared_preferences: ^2.3.2
+
+  # Code syntax highlighting
+  flutter_highlight: ^0.7.0
+
+  # File picker (for export to file)
+  file_picker: ^8.1.2
+
+  # Clipboard
+  super_clipboard: ^0.8.18
+
+  # URL parsing helpers
+  uri: ^1.0.0
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
